@@ -1,0 +1,4 @@
+# Insert this entry into the existing keybindings: list in config.yaml.
+# Adjust the path and shortcut as needed.
+  - commands: ['shell-exec --hide-window powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\Tools\ControlMyMonitor\SwitchInput.ps1']
+    bindings: ['alt+shift+x']
